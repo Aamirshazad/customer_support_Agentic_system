@@ -17,7 +17,7 @@ class StateInput(TypedDict):
 
 class State(MessagesState):
     # This state class has the messages key build in
-    pass
+    user_preferences: str 
 
 class UserPreferences(BaseModel):
     """Updated user preferences based on user's feedback."""

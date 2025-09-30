@@ -22,6 +22,7 @@ dependencies = [
     "rich",
     "langchain>=1.0.0a9",
     "langgraph>=1.0.0a3",
+    "langgraph-supervisor>=0.0.28",
 ]
 
 [project.optional-dependencies]

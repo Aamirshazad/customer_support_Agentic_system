@@ -1,7 +1,9 @@
 {
     "dockerfile_lines": [],
     "graphs": {
-      "email_assistant": "./src/MyAgent/agent.py:graph"
+      "customer_support_agents": "./src/MyAgent/agent.py:graph",
+      "supervisor_agent ": "./src/MyAgent/user_agent.py:supervisor_agent"
+
     },
     "python_version": "3.12",
     "env": ".env",
